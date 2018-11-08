@@ -1,2 +1,2 @@
-## [搭建私链](https://github.com/evilmao/go-ethereum-Hashchain/wiki/%E6%90%AD%E5%BB%BA%E7%A7%81%E9%93%BE)
+### [搭建私链](https://github.com/evilmao/go-ethereum-Hashchain/wiki/%E6%90%AD%E5%BB%BA%E7%A7%81%E9%93%BE)
 
